@@ -1,0 +1,12 @@
+{
+  "name": "fluent-korean-skill",
+  "version": "1.0.0",
+  "description": "Claude가 한국어로 답변할 때 의미가 명확한 한국어 문장을 쓰게 하는 Skill입니다. snflkd/fluent-korean의 지침을 바탕으로 합니다.",
+  "author": {
+    "name": "gws8820",
+    "url": "https://github.com/gws8820"
+  },
+  "repository": "https://github.com/gws8820/fluent-korean-skill",
+  "license": "MIT",
+  "keywords": ["korean", "한국어", "skill", "fluent-korean"]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "fluent-korean-skill",
+  "owner": {
+    "name": "gws8820"
+  },
+  "metadata": {
+    "description": "snflkd/fluent-korean 지침을 Skill로 배포하는 마켓플레이스",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "fluent-korean-skill",
+      "source": "./plugins/fluent-korean-skill",
+      "description": "Claude가 한국어로 답변할 때 의미가 명확한 한국어 문장을 쓰게 하는 Skill입니다. snflkd/fluent-korean의 지침을 바탕으로 합니다."
+    }
+  ]
+}
