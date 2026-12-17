@@ -10,16 +10,19 @@ LLM은 한국어로 답할 때 조사와 어미를 빼먹고, 명사형으로 �
 
 ## 설치 방법
 
+Claude 플러그인 디렉터리에 등록되어 있습니다.
+
+### Claude 앱 (웹, 데스크톱, 모바일)
+
+사이드바의 **Plugins**에서 `Fluent Korean Skill`을 검색해 설치합니다.
+
 ### Claude Code
+
+`/plugin`의 **Discover** 탭에서 `Fluent Korean Skill`을 검색해 설치합니다. 명령어로도 설치할 수 있습니다.
 
 ```
 /plugin install fluent-korean-skill --marketplace gws8820/fluent-korean-skill
 ```
-
-### claude.ai
-
-1. [Releases](https://github.com/gws8820/fluent-korean-skill/releases/latest)에서 `fluent-korean.zip`을 내려받습니다.
-2. 설정의 Skills 메뉴에서 zip 파일을 업로드합니다.
 
 ## 출처
 
