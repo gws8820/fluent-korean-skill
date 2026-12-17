@@ -8,5 +8,13 @@
   },
   "repository": "https://github.com/gws8820/fluent-korean-skill",
   "license": "MIT",
-  "keywords": ["korean", "한국어", "skill", "fluent-korean"]
+  "keywords": [
+    "korean",
+    "한국어",
+    "skill",
+    "fluent-korean"
+  ],
+  "homepage": "https://github.com/gws8820/fluent-korean-skill",
+  "privacyPolicyUrl": "https://github.com/gws8820/fluent-korean-skill/blob/main/PRIVACY.md",
+  "supportUrl": "https://github.com/gws8820/fluent-korean-skill/issues"
 }
